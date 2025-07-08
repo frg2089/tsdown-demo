@@ -1,0 +1,9 @@
+{
+  "extends": "@tomjs/tsconfig/vue-dom.json",
+  "compilerOptions": {
+    "composite": true,
+    "types": [],
+    "isolatedDeclarations": true
+  },
+  "include": ["src/**/*.ts", "src/**/*.vue", "obj/**/*.d.ts"]
+}
